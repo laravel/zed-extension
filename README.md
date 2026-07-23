@@ -2,6 +2,7 @@
 
 - [Introduction](#introduction)
 - [Installation](#installation)
+    - [Development Installation](#development-installation)
     - [Requirements](#requirements)
 - [Configuration](#configuration)
     - [Automatic LSP Downloads](#automatic-lsp-downloads)
@@ -15,7 +16,11 @@ The Laravel Zed extension integrates the [Laravel LSP](https://github.com/larave
 
 ## Installation
 
-To install the extension, run `zed: install dev extension` from the Zed command palette and select the extension's directory:
+Open the Extensions page from the Zed command palette with `zed: extensions`, search for "Laravel", and select **Install**.
+
+### Development Installation
+
+To install the extension from source, run `zed: install dev extension` from the Zed command palette and select the extension's directory:
 
 ```sh
 /path/to/zed-extension
