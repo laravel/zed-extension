@@ -1,6 +1,10 @@
-# Laravel Zed Extension
+## Introduction
 
 The Laravel Zed extension integrates the [Laravel LSP](https://github.com/laravel/lsp) server with Zed, providing completions, hover information, diagnostics, links, and code actions for your PHP and Blade files.
+
+## LSP Documentation
+
+Documentation for Laravel LSP can be found in the [Laravel LSP repository](https://github.com/laravel/lsp).
 
 ## Installation
 
@@ -8,15 +12,9 @@ Open the Extensions page from the Zed command palette with `zed: extensions`, se
 
 ## Configuration
 
-No configuration is required by default. The extension automatically downloads the latest standalone Laravel LSP server binary and starts it for PHP and Blade files. The following platforms are supported:
+No configuration is required by default.
 
-- macOS arm64 and x64
-- Linux arm64 and x64
-- Windows x64
-
-### Initialization Options
-
-To pass initialization options directly to the Laravel LSP server, you may configure `lsp.laravel.initialization_options`:
+To pass initialization options directly to the Laravel LSP server, configure `lsp.laravel.initialization_options` in your Zed settings:
 
 ```json
 {
@@ -32,26 +30,22 @@ To pass initialization options directly to the Laravel LSP server, you may confi
 
 For the full list of available configuration options, see the [Laravel LSP repository](https://github.com/laravel/lsp).
 
-## Force-Updating the Laravel LSP
+## Updates
 
-The extension checks for Laravel LSP updates at most once every two hours. To force an update check without waiting, delete the update-check timestamp file from the extension's work directory:
+The extension checks for Laravel LSP updates at most once every two hours. To force an update check without waiting, delete the `.last-update-check` file from the `laravel-lsp` directory in the extension's work directory, then run `editor: restart language server` from the command palette.
 
-- macOS:
+## Contributing
 
-  ```sh
-  rm -f "$HOME/Library/Application Support/Zed/extensions/work/laravel/laravel-lsp/.last-update-check"
-  ```
+Thank you for considering contributing to the Laravel Zed extension! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
 
-- Linux:
+## Code of Conduct
 
-  ```sh
-  rm -f "$HOME/.local/share/zed/extensions/work/laravel/laravel-lsp/.last-update-check"
-  ```
+In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
 
-- Windows (PowerShell):
+## Security Vulnerabilities
 
-  ```powershell
-  Remove-Item "$env:LOCALAPPDATA\Zed\extensions\work\laravel\laravel-lsp\.last-update-check" -ErrorAction Ignore
-  ```
+Please review [our security policy](https://github.com/laravel/zed-extension/security/policy) on how to report security vulnerabilities.
 
-Then, run `editor: restart language server` from the command palette. The extension will immediately check for the latest `laravel/lsp` release and download it if a newer version is available.
+## License
+
+The Laravel Zed extension is open-sourced software licensed under the [MIT license](https://opensource.org/license/mit).
