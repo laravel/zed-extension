@@ -6,12 +6,6 @@ The Laravel Zed extension integrates the [Laravel LSP](https://github.com/larave
 
 Open the Extensions page from the Zed command palette with `zed: extensions`, search for "Laravel", and select **Install**.
 
-### Requirements
-
-- Zed PHP language support for PHP files.
-- The Blade extension for Blade files.
-- PHP and Composer available to your Laravel project.
-
 ## Configuration
 
 No configuration is required by default. The extension automatically downloads the latest standalone Laravel LSP server binary and starts it for PHP and Blade files. The following platforms are supported:
