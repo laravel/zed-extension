@@ -1,30 +1,10 @@
 # Laravel Zed Extension
 
-- [Introduction](#introduction)
-- [Installation](#installation)
-    - [Development Installation](#development-installation)
-    - [Requirements](#requirements)
-- [Configuration](#configuration)
-    - [Automatic LSP Downloads](#automatic-lsp-downloads)
-    - [Custom Server Binary](#custom-server-binary)
-    - [Initialization Options](#initialization-options)
-- [Force-Updating the Laravel LSP](#force-updating-the-laravel-lsp)
-
-## Introduction
-
 The Laravel Zed extension integrates the [Laravel LSP](https://github.com/laravel/lsp) server with Zed, providing completions, hover information, diagnostics, links, and code actions for your PHP and Blade files.
 
 ## Installation
 
 Open the Extensions page from the Zed command palette with `zed: extensions`, search for "Laravel", and select **Install**.
-
-### Development Installation
-
-To install the extension from source, run `zed: install dev extension` from the Zed command palette and select the extension's directory:
-
-```sh
-/path/to/zed-extension
-```
 
 ### Requirements
 
@@ -34,30 +14,11 @@ To install the extension from source, run `zed: install dev extension` from the 
 
 ## Configuration
 
-### Automatic LSP Downloads
-
 No configuration is required by default. The extension automatically downloads the latest standalone Laravel LSP server binary and starts it for PHP and Blade files. The following platforms are supported:
 
 - macOS arm64 and x64
 - Linux arm64 and x64
 - Windows x64
-
-### Custom Server Binary
-
-To use a local or custom Laravel LSP server, you may configure the server path in your Zed settings:
-
-```json
-{
-  "lsp": {
-    "laravel": {
-      "binary": {
-        "path": "/path/to/lsp/server",
-        "arguments": []
-      }
-    }
-  }
-}
-```
 
 ### Initialization Options
 
@@ -68,14 +29,14 @@ To pass initialization options directly to the Laravel LSP server, you may confi
   "lsp": {
     "laravel": {
       "initialization_options": {
-        "routeCompletion": false,
-        "phpEnvironment": "sail",
-        "phpCommand": ["./vendor/bin/sail", "php"]
+        "phpEnvironment": "sail"
       }
     }
   }
 }
 ```
+
+For the full list of available configuration options, see the [Laravel LSP repository](https://github.com/laravel/lsp).
 
 ## Force-Updating the Laravel LSP
 
