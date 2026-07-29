@@ -10,8 +10,6 @@ Documentation for Laravel LSP can be found in the [Laravel LSP repository](https
 
 Open the Extensions page from the Zed command palette with `zed: extensions`, search for **Laravel (Official)**, and select **Install**.
 
-This is the official extension maintained by Laravel. A separately maintained community Laravel extension is also available; enable one Laravel LSP at a time to avoid duplicate completions, diagnostics, and other editor results.
-
 ## Configuration
 
 No configuration is required by default.
